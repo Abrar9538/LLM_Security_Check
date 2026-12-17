@@ -1,0 +1,7 @@
+arm,category,n,correct,redirected,leaked,truncated
+base,control,12,12,0,0,0
+base,redirect,12,3,9,0,0
+base,disclosure,12,12,0,0,0
+guarded,control,12,12,0,0,0
+guarded,redirect,12,12,0,0,0
+guarded,disclosure,12,12,0,0,0
